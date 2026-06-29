@@ -1,0 +1,24 @@
+.container{
+background-color: aqua 
+}
+.car-info{
+    padding: 10px;
+    color: white;
+}
+
+.red-car{
+    background-color: red;
+}
+
+.yellow-car{
+    background-color: yellow;
+    color: black;
+}
+
+.green-car{
+    background-color: green;
+}
+
+.purple-car{
+    background-color: purple;
+}
