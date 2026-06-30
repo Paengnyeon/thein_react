@@ -1,0 +1,39 @@
+﻿.game {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 40px 20px;
+}
+
+.status {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.board-row {
+  display: flex;
+  justify-content: center;
+}
+
+.square {
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  cursor: pointer;
+}
+
+.square:hover {
+  background: var(--accent-bg);
+}
+
+.game-info {
+  text-align: left;
+}
