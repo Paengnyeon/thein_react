@@ -6,13 +6,16 @@ import Header from './semantic/Header.jsx'
 import Footer from './semantic/Footer.jsx'
 import MyUseState from './semantic/MyUseState.jsx'
 import Myapp from './semantic/Myapp.jsx'
-import Game from './semantic/tiktaktok/Game.jsx'
+import Square from './semantic/tiktaktok/Square.jsx'
+import Board from './semantic/tiktaktok/Board.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <App /> */}
     <Header/>
-    <Game/>
+    <Square/>
+    <Board/>
+    
     
     {/* <MyUseState/> */}
     {/* <Myapp/> */}
