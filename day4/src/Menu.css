@@ -1,0 +1,45 @@
+.menu {
+  margin-bottom: 32px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #657054;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu-item a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu-item a:hover {
+  outline: 1px solid #ff6b6b;
+}
+
+.menu-item a.active {
+  background: #ffffff;
+  color: #3f4935;
+}
+
+@media (max-width: 600px) {
+  .menu-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
